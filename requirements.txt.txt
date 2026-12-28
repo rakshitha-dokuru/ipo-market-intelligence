@@ -1,0 +1,32 @@
+
+# Core application
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning and Explainable AI
+xgboost
+shap
+
+# Deep Learning and NLP
+tensorflow
+torch
+transformers
+gnews
+
+# Reports and Excel
+openpyxl
+reportlab
+
+# Web data extraction
+beautifulsoup4
+html5lib
+lxml
+
