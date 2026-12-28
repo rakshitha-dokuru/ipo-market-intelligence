@@ -1,0 +1,15 @@
+Section,Field,Value
+Summary,Generated Time,13 July 2026 | 10:56 PM
+Summary,Prediction (%),16.12
+Summary,Confidence (%),85
+Summary,Dynamic ICI,67.89
+Summary,Current GMP,30.0
+Summary,Recommendation,WATCH
+Prediction Features,QIB,15.0
+Prediction Features,HNI,8.0
+Prediction Features,RII,2.0
+Prediction Features,Total,25.0
+Prediction Features,Issue_Size(crores),1000.0
+Prediction Features,Offer Price,300.0
+Prediction Features,ICI_v2,67.89
+Prediction Features,GMP_Proxy,30.0
